@@ -1,0 +1,81 @@
+.index{
+    background-image: url(dossier_image/burger1.webp);
+    background-size: cover;
+}
+.index_titre{
+    color: white;
+    text-align: center;
+    font-size: 100px;
+}
+.bouton_index{
+    background-color: red;
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 6px 6px 6px 6px ;
+    font-size: 25px;
+    margin: 10px;
+    padding: 5px;
+}
+.bouton_index:hover{
+    font-size: 30px; ;
+}
+.colora{
+    color: black;
+    text-decoration: dotted;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.menu{
+    font-family: 'Poppins', 'Montserrat', Arial, sans-serif;
+    color: white;
+}
+.menutitre{
+    text-align: center;
+    font-size: 50px;
+    color: white;
+}
+.conho{
+    background-image: url(dossier_image/image_restaurant-fondecran.jpg);
+}
+.formulaire{
+    text-align: center;
+    font-size: larger;
+}
+.Co{
+    text-align: center;
+    font-size: 40px;
+}
+.Ho{
+    text-align: center;
+    font-size: 40px;
+}
+.liste{
+    text-align: center;
+    font-size: larger;
+}
+.bouton_contact{
+    background-color: blueviolet ;
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 6px 6px 6px 6px ;
+    font-size: 25px;
+    margin: 10px;
+    padding: 5px;
+}
+.bouton_contact:hover{
+     font-size: 30px; ;
+}
+.menubody{
+    background-image: url(dossier_image/3.avif);
+    background-size: cover;
+}
+.propos{
+    text-align: center;
+    font-family: 'Poppins', 'Montserrat', Arial, sans-serif;
+}
+.aprops{
+    background-color: cadetblue;
+}
